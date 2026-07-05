@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Node.js Cơ Bản",
+    "description": "Học cách xây dựng API với Node.js",
+    "price": 500000,
+    "instructor": "Anh Tuấn"
+  },
+  {
+    "id": 2,
+    "title": "Express và REST API",
+    "description": "Xây dựng API RESTful chuyên nghiệp",
+    "price": 750000,
+    "instructor": "Chị Linh"
+  },
+  {
+    "id": 3,
+    "title": "Backend với JWT",
+    "description": "Bảo mật API bằng JWT và phân quyền",
+    "price": 900000,
+    "instructor": "Anh Khoa"
+  }
+]
