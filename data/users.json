@@ -4,5 +4,11 @@
     "username": "testuser1783255400157",
     "password": "$2a$10$MCIhn6EMQrbYuFupyvO2ru5qzKUYOKzHBq7qranvPvumuokwwgj.u",
     "role": "user"
+  },
+  {
+    "id": 1783597934497,
+    "username": "testuser1783597934408",
+    "password": "$2a$10$nyRG5AQzEMn77Sks1jpJ0eMjtOuq.UzjWHOpqb0tK8fUeVt08/hXC",
+    "role": "user"
   }
 ]
